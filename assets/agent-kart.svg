@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>에이전트 카트</title>
+  <defs>
+    <radialGradient id="sky" cx=".57" cy=".36" r=".73">
+      <stop stop-color="#24d8ff"/>
+      <stop offset=".47" stop-color="#067cdb"/>
+      <stop offset=".78" stop-color="#153e8f"/>
+      <stop offset="1" stop-color="#081b49"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffe564"/>
+      <stop offset=".49" stop-color="#ffbc1e"/>
+      <stop offset="1" stop-color="#ff870d"/>
+    </linearGradient>
+    <linearGradient id="cream" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".54" stop-color="#fffbe0"/>
+      <stop offset="1" stop-color="#ffd896"/>
+    </linearGradient>
+    <linearGradient id="visor" x2="0" y2="1">
+      <stop stop-color="#0d304e"/>
+      <stop offset="1" stop-color="#081935"/>
+    </linearGradient>
+    <pattern id="flag" width="68" height="68" patternUnits="userSpaceOnUse">
+      <path fill="#fffce8" d="M0 0h68v68H0z"/>
+      <path fill="#102653" d="M0 0h34v34H0zm34 34h34v34H34z"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <g transform="rotate(-8 256 256)">
+    <path fill="#59e5ff" opacity=".31" d="M-56 72h435L-56 107zm0 59h236l-21 12H-56zm224 18h402v-30zM-56 276h127l18 11H-56zm0 23h246l19 7H-56zm360-18h266v-15z"/>
+    <path fill="#6de6ff" opacity=".62" d="M70 118h75l-7 6H54zm322-6h171v-8zM-22 318h142l-7 5H-22zm458-12h141v-5z"/>
+    <path fill="#081d47" d="M-64 315h640v124H-64z"/>
+    <path fill="#ff5128" d="M-64 320h640v105H-64z"/>
+    <path fill="#ffd026" d="M-64 320h640v9H-64zm0 98h640v7H-64z"/>
+    <g transform="translate(0 340) skewX(-14)">
+      <rect x="-64" width="660" height="68" fill="url(#flag)"/>
+    </g>
+    <path fill="#58cffa" opacity=".39" d="M52 477h411l-382-17zm316-27h191v10z"/>
+    <g id="agent" transform="translate(256 238) scale(2.72) translate(-88 -41)">
+      <path fill="#03122e" opacity=".55" transform="translate(-1 3.5)" stroke="#03122e" stroke-linejoin="round" stroke-width="5" d="M4 18l9 13 22 7-22-4 11 14 19 4-18-1 12 12 10 3q4 11 18 11h46q14 0 18-11l10-3 12-12-18 1 19-4 11-14-22 4 22-7 9-13-41 11Q126 4 85 5 60 6 48 29Z"/>
+      <g stroke="#0b1e43" stroke-linejoin="round" stroke-width="4">
+        <path d="M59 33 4 18l9 13 22 7-22-4 11 14 19 4-18-1 12 12 27 5m53-35 55-15-9 13-22 7 22-4-11 14-19 4 18-1-12 12-27 5" fill="url(#cream)"/>
+        <path d="M44 53C38 19 76 5 85 5c36-1 55 18 47 52L99 73l-27-1Z" fill="url(#gold)"/>
+        <path d="M52 32q4-15 24-19L67 28Z" stroke="none" fill="#fff6b6"/>
+        <path d="M83 8q13 3 17 21l6 23" fill="none" stroke="#ff6826" stroke-width="8"/>
+        <rect x="36" y="35" width="23" height="30" rx="10" fill="#148cf1"/>
+        <rect x="117" y="35" width="23" height="30" rx="10" fill="#148cf1"/>
+        <rect x="47" y="29" width="82" height="48" rx="18" fill="url(#cream)"/>
+        <rect x="55" y="36" width="66" height="33" rx="13" fill="url(#visor)"/>
+        <path d="M74 47v11m28-11v11" stroke="#62fff1" stroke-width="8" stroke-linecap="round"/>
+        <path d="M63 42h46" stroke="#ffffff" stroke-opacity=".22" stroke-width="3"/>
+        <path d="M128 6l4 9 8 2-8 3-4 9-4-9-8-3 8-2Z" stroke="none" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
