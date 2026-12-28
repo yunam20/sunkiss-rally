@@ -2,9 +2,19 @@
 
 **[브라우저에서 레이스 시작](https://yunam20.github.io/sunkiss-rally/)** · [이용허락서](LICENSE.md)
 
+[한국어](https://yunam20.github.io/sunkiss-rally/?lang=ko) · [English](https://yunam20.github.io/sunkiss-rally/?lang=en) · [日本語](https://yunam20.github.io/sunkiss-rally/?lang=ja) · [简体中文](https://yunam20.github.io/sunkiss-rally/?lang=zh-CN) · [繁體中文](https://yunam20.github.io/sunkiss-rally/?lang=zh-TW) · [Español](https://yunam20.github.io/sunkiss-rally/?lang=es) · [Français](https://yunam20.github.io/sunkiss-rally/?lang=fr) · [Deutsch](https://yunam20.github.io/sunkiss-rally/?lang=de) · [Português](https://yunam20.github.io/sunkiss-rally/?lang=pt)
+
 [![미스트랄 캣이 파리의 철탑과 대관람차 사이로 날아가는 실제 주행 장면](cover.jpg)](https://yunam20.github.io/sunkiss-rally/#republic)
 
 열두 명의 AI 드라이버와 열두 대의 카트로 열네 코스를 달립니다. 네 개의 그랑프리 컵에서 여덟 대가 우승을 겨룹니다. PC에서는 두 명이 화면을 나눠 자유 경기나 4대4 우편 쟁탈전을 즐길 수도 있어요.
+
+## 테스트 14 · 언어와 홈 화면
+
+**0.8.0**은 브라우저 언어로 시작합니다. 위에서 원하는 언어를 눌러 바로 플레이할 수 있습니다. 계속 쓸 언어는 차고의 **설정 → 현재 언어**에서 고르세요.
+
+iPhone Chrome에서 **공유 → 홈 화면에 추가**를 누르세요. **웹 앱으로 열기**가 보이면 켜고 추가한 뒤, 홈 화면 아이콘으로 실행하면 주소창 없이 플레이할 수 있습니다.
+
+기존 기록이 새 앱에 보이지 않으면 기존 브라우저의 **차고 → 설정 → 기록 옮기기**에서 파일을 내보내세요. 새 앱의 같은 메뉴에서 파일을 불러와 합칠 수 있습니다.
 
 ## 테스트 13 · 모바일 터치
 
