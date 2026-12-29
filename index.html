@@ -1,254 +1,36 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#122d61">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="에이전트 카트">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
-<link rel="icon" href="./sun.svg">
-<meta name="application-name" content="에이전트 카트">
-<meta name="description" content="AI 에이전트 12명과 함께 4개 컵의 14개 코스를 달리는 3D 카트 레이스. 친구와 화면을 나눠 겨루고 12,288m의 결승 코스 특이점에 도전하세요.">
-<title>에이전트 카트</title>
-  <script>window.sunkissFleet=[{"url":"./assets/pair-0-4b4b84ae8f94.bin","bytes":440937,"parts":{"drivers/0.glb":[0,42883,172920],"karts/0.glb":[42883,398054,1189716]}},{"url":"./assets/pair-1-0809ac4593c0.bin","bytes":776921,"parts":{"drivers/1.glb":[0,410384,798936],"karts/1.glb":[410384,366537,1070072]}},{"url":"./assets/pair-2-94d94a1c86bd.bin","bytes":707024,"parts":{"drivers/2.glb":[0,218116,331464],"karts/2.glb":[218116,488908,1392032]}},{"url":"./assets/pair-3-cd603e2dec95.bin","bytes":532153,"parts":{"drivers/3.glb":[0,197304,340124],"karts/3.glb":[197304,334849,986216]}},{"url":"./assets/pair-4-2dd03007b518.bin","bytes":954190,"parts":{"drivers/4.glb":[0,510953,744800],"karts/4.glb":[510953,443237,1340120]}},{"url":"./assets/pair-5-921c51d2f21c.bin","bytes":1004554,"parts":{"drivers/5.glb":[0,548884,1103948],"karts/5.glb":[548884,455670,1350348]}},{"url":"./assets/pair-6-4d59ee484361.bin","bytes":1091909,"parts":{"drivers/6.glb":[0,668212,878572],"karts/6.glb":[668212,423697,1214512]}},{"url":"./assets/pair-7-4214d74fe9fb.bin","bytes":997365,"parts":{"drivers/7.glb":[0,495014,744656],"karts/7.glb":[495014,502351,1403156]}},{"url":"./assets/pair-8-865f61f88fca.bin","bytes":1081197,"parts":{"drivers/8.glb":[0,606993,928636],"karts/8.glb":[606993,474204,1325012]}},{"url":"./assets/pair-9-f6d7974ed853.bin","bytes":805758,"parts":{"drivers/9.glb":[0,268654,603760],"karts/9.glb":[268654,537104,1446340]}},{"url":"./assets/pair-10-f27615e53fde.bin","bytes":568987,"parts":{"drivers/10.glb":[0,191958,407420],"karts/10.glb":[191958,377029,1157748]}},{"url":"./assets/pair-11-d878f9bc0ea5.bin","bytes":788356,"parts":{"drivers/11.glb":[0,221960,448032],"karts/11.glb":[221960,566396,1322232]}},{"url":"./assets/flight-6f940a77527f.bin","bytes":317773,"parts":{"launch/flight.glb":[0,317773,949828]}},{"url":"./assets/whale-4a09f8a68584.bin","bytes":440060,"parts":{"ocean/whale.glb":[0,440060,1263144]}}];window.sunkissMedia={"audio/abyss.mp3":"./assets/audio-abyss-a4ff3c2053ba.mp3","audio/alps.mp3":"./assets/audio-alps-7c1723b680bb.mp3","audio/berry.mp3":"./assets/audio-berry-2cba6dbd9a4a.mp3","audio/coast.mp3":"./assets/audio-coast-ba43a797d3d4.mp3","audio/commons.mp3":"./assets/audio-commons-2dd26f909fcd.mp3","audio/finish.mp3":"./assets/audio-finish-d1e19e2b3d1c.mp3","audio/frontier.mp3":"./assets/audio-frontier-9020de104788.mp3","audio/horizon.mp3":"./assets/audio-horizon-6731475a2f17.mp3","audio/ignition.mp3":"./assets/audio-ignition-5f21219c9025.mp3","audio/lantern.mp3":"./assets/audio-lantern-df38a1d361d1.mp3","audio/mainframe.mp3":"./assets/audio-mainframe-b7a8cf3dfddc.mp3","audio/orbital.mp3":"./assets/audio-orbital-ad16a7c4d0ca.mp3","audio/paddock.mp3":"./assets/audio-paddock-a7eab78428f5.mp3","audio/pedal.mp3":"./assets/audio-pedal-0e12ad9115f5.mp3","audio/radio.mp3":"./assets/audio-radio-78e243a23008.mp3","audio/republic.mp3":"./assets/audio-republic-240fde891efb.mp3","audio/scroll.mp3":"./assets/audio-scroll-de77db3cf046.mp3","audio/sequence.mp3":"./assets/audio-sequence-88196766403b.mp3","audio/stratus.mp3":"./assets/audio-stratus-dc49996984a4.mp3","audio/switch.mp3":"./assets/audio-switch-a10aa09c9e9c.mp3","audio/tour.mp3":"./assets/audio-tour-de45d84ae294.mp3","launch/cloud.webp":"./assets/launch-cloud-615ec6239e81.webp","launch/pacific.webp":"./assets/launch-pacific-e3f21c16a677.webp","art/atlas-1.webp":"./assets/art-atlas-1-d6c81751a31e.webp","art/atlas-10.webp":"./assets/art-atlas-10-24e79a8b9bd6.webp","art/atlas-11.webp":"./assets/art-atlas-11-4ee6e2c11585.webp","art/atlas-12.webp":"./assets/art-atlas-12-0f41b0d85da1.webp","art/atlas-13.webp":"./assets/art-atlas-13-09de1b9720c6.webp","art/atlas-2.webp":"./assets/art-atlas-2-5228badc3076.webp","art/atlas-3.webp":"./assets/art-atlas-3-1a2eacc76eb8.webp","art/atlas-4.webp":"./assets/art-atlas-4-664f95ee374e.webp","art/atlas-5.webp":"./assets/art-atlas-5-a453bb16381c.webp","art/atlas-6.webp":"./assets/art-atlas-6-19eb178d975f.webp","art/atlas-7.webp":"./assets/art-atlas-7-0f2bdf9f45f6.webp","art/atlas-8.webp":"./assets/art-atlas-8-80689adaec9c.webp","art/atlas-9.webp":"./assets/art-atlas-9-af974fc62248.webp","art/course-0.webp":"./assets/art-course-0-f308d450cfac.webp","art/course-1.webp":"./assets/art-course-1-772ea5ba9d52.webp","art/course-10.webp":"./assets/art-course-10-0eef98a18c36.webp","art/course-11.webp":"./assets/art-course-11-9ea7be201918.webp","art/course-12.webp":"./assets/art-course-12-e46e27731ac8.webp","art/course-13.webp":"./assets/art-course-13-00b597d62cb5.webp","art/course-2.webp":"./assets/art-course-2-9fc639fcbccd.webp","art/course-3.webp":"./assets/art-course-3-a7fd522e349d.webp","art/course-4.webp":"./assets/art-course-4-5038d193c57c.webp","art/course-5.webp":"./assets/art-course-5-44b0cbad6703.webp","art/course-6.webp":"./assets/art-course-6-9629ac7d6d60.webp","art/course-7.webp":"./assets/art-course-7-fad063748663.webp","art/course-8.webp":"./assets/art-course-8-72e7d42ce06e.webp","art/course-9.webp":"./assets/art-course-9-62c65b54b7bd.webp","art/course.webp":"./assets/art-course-3d2b713cef67.webp","art/driver-0.webp":"./assets/art-driver-0-28eb1c6baedb.webp","art/driver-1.webp":"./assets/art-driver-1-ad1f7f48cc7c.webp","art/driver-10.webp":"./assets/art-driver-10-8d57e4538e44.webp","art/driver-11.webp":"./assets/art-driver-11-2f8d95a36436.webp","art/driver-2.webp":"./assets/art-driver-2-dcd1a38fc84b.webp","art/driver-3.webp":"./assets/art-driver-3-e79944f9dbff.webp","art/driver-4.webp":"./assets/art-driver-4-5dc55f728dfc.webp","art/driver-5.webp":"./assets/art-driver-5-e02c5690d3c1.webp","art/driver-6.webp":"./assets/art-driver-6-a8a31846b1e9.webp","art/driver-7.webp":"./assets/art-driver-7-6f99a334b3bc.webp","art/driver-8.webp":"./assets/art-driver-8-5c0846048cb5.webp","art/driver-9.webp":"./assets/art-driver-9-628dec4613dc.webp","art/era-0.webp":"./assets/art-era-0-ed77dbe99207.webp","art/era-1.webp":"./assets/art-era-1-6020cc0675ea.webp","art/era-10.webp":"./assets/art-era-10-89c52e28eb40.webp","art/era-11.webp":"./assets/art-era-11-0dd6a5f912a3.webp","art/era-2.webp":"./assets/art-era-2-6efbf9e3f1f3.webp","art/era-3.webp":"./assets/art-era-3-62411490bd1b.webp","art/era-4.webp":"./assets/art-era-4-84b5504cc471.webp","art/era-5.webp":"./assets/art-era-5-66fdc62cee77.webp","art/era-6.webp":"./assets/art-era-6-1c789a52e914.webp","art/era-7.webp":"./assets/art-era-7-eb487a950d81.webp","art/era-8.webp":"./assets/art-era-8-be2d2d884331.webp","art/era-9.webp":"./assets/art-era-9-3daecd070cdc.webp","art/guide-1-0.webp":"./assets/art-guide-1-0-b3c5f6bfd5d5.webp","art/guide-1-1.webp":"./assets/art-guide-1-1-774b75ad5bf8.webp","art/guide-1-2.webp":"./assets/art-guide-1-2-be98d9d1c51d.webp","art/guide-1-3.webp":"./assets/art-guide-1-3-2595853fda5f.webp","art/guide-1-4.webp":"./assets/art-guide-1-4-fcbcb0785581.webp","art/guide-1-5.webp":"./assets/art-guide-1-5-895933e28fc9.webp","art/guide-1-6.webp":"./assets/art-guide-1-6-28e28342f5a5.webp","art/guide-1-7.webp":"./assets/art-guide-1-7-9fab785885ce.webp","art/guide-10-0.webp":"./assets/art-guide-10-0-f4bf4b2d81de.webp","art/guide-10-1.webp":"./assets/art-guide-10-1-de1790a70d2a.webp","art/guide-10-2.webp":"./assets/art-guide-10-2-6a62785b660f.webp","art/guide-10-3.webp":"./assets/art-guide-10-3-faa1d2f5ab02.webp","art/guide-10-4.webp":"./assets/art-guide-10-4-013a3e96ed0a.webp","art/guide-10-5.webp":"./assets/art-guide-10-5-d1635d0d0002.webp","art/guide-10-6.webp":"./assets/art-guide-10-6-d0d4e4b6fe02.webp","art/guide-10-7.webp":"./assets/art-guide-10-7-105aa2aec45e.webp","art/guide-11-0.webp":"./assets/art-guide-11-0-d99d92d04c70.webp","art/guide-11-1.webp":"./assets/art-guide-11-1-26342ec2597a.webp","art/guide-11-2.webp":"./assets/art-guide-11-2-b8bdd96ca96c.webp","art/guide-11-3.webp":"./assets/art-guide-11-3-edd39b8a3ecf.webp","art/guide-11-4.webp":"./assets/art-guide-11-4-daa90004185a.webp","art/guide-11-5.webp":"./assets/art-guide-11-5-16f0a40a350d.webp","art/guide-11-6.webp":"./assets/art-guide-11-6-63beaee099b7.webp","art/guide-11-7.webp":"./assets/art-guide-11-7-0b3bd360c206.webp","art/guide-12-0.webp":"./assets/art-guide-12-0-539f1883f818.webp","art/guide-12-1.webp":"./assets/art-guide-12-1-b57bbe3ef0cc.webp","art/guide-12-2.webp":"./assets/art-guide-12-2-3f1ffe410530.webp","art/guide-12-3.webp":"./assets/art-guide-12-3-9df13f3292ee.webp","art/guide-12-4.webp":"./assets/art-guide-12-4-ed4dc6d4e8ac.webp","art/guide-12-5.webp":"./assets/art-guide-12-5-96e1fd2d7609.webp","art/guide-12-6.webp":"./assets/art-guide-12-6-3d246970f4dd.webp","art/guide-12-7.webp":"./assets/art-guide-12-7-1997f16e9804.webp","art/guide-13-0.webp":"./assets/art-guide-13-0-12d4ddb8302f.webp","art/guide-13-1.webp":"./assets/art-guide-13-1-739cfb407096.webp","art/guide-13-2.webp":"./assets/art-guide-13-2-76d66da32c2e.webp","art/guide-13-3.webp":"./assets/art-guide-13-3-c6cd581a5467.webp","art/guide-13-4.webp":"./assets/art-guide-13-4-fc98f3ce9d56.webp","art/guide-13-5.webp":"./assets/art-guide-13-5-e8ae8e62e895.webp","art/guide-13-6.webp":"./assets/art-guide-13-6-6e229357b5b5.webp","art/guide-13-7.webp":"./assets/art-guide-13-7-081f647b958c.webp","art/guide-2-0.webp":"./assets/art-guide-2-0-7996e2340a6b.webp","art/guide-2-1.webp":"./assets/art-guide-2-1-57ebb277b2e9.webp","art/guide-2-2.webp":"./assets/art-guide-2-2-5d3553b6e322.webp","art/guide-2-3.webp":"./assets/art-guide-2-3-ae9bc6308a56.webp","art/guide-2-4.webp":"./assets/art-guide-2-4-6047d6979504.webp","art/guide-2-5.webp":"./assets/art-guide-2-5-57efeda9bde9.webp","art/guide-2-6.webp":"./assets/art-guide-2-6-a6361cd2766a.webp","art/guide-2-7.webp":"./assets/art-guide-2-7-f437cb4298f7.webp","art/guide-3-0.webp":"./assets/art-guide-3-0-afd67987a02b.webp","art/guide-3-1.webp":"./assets/art-guide-3-1-374f9700aba6.webp","art/guide-3-2.webp":"./assets/art-guide-3-2-2efce7048ff7.webp","art/guide-3-3.webp":"./assets/art-guide-3-3-c64bc211dca8.webp","art/guide-3-4.webp":"./assets/art-guide-3-4-16f4e71b471f.webp","art/guide-3-5.webp":"./assets/art-guide-3-5-b9a34f8c6ef7.webp","art/guide-3-6.webp":"./assets/art-guide-3-6-46f956c786d8.webp","art/guide-3-7.webp":"./assets/art-guide-3-7-728235748a87.webp","art/guide-4-0.webp":"./assets/art-guide-4-0-59e825cd1522.webp","art/guide-4-1.webp":"./assets/art-guide-4-1-c210835db9e2.webp","art/guide-4-2.webp":"./assets/art-guide-4-2-71b1f76aa178.webp","art/guide-4-3.webp":"./assets/art-guide-4-3-e8c05fddd9d7.webp","art/guide-4-4.webp":"./assets/art-guide-4-4-be300b91e471.webp","art/guide-4-5.webp":"./assets/art-guide-4-5-647fddac8f32.webp","art/guide-4-6.webp":"./assets/art-guide-4-6-7d60311d6a31.webp","art/guide-4-7.webp":"./assets/art-guide-4-7-5cb2d5f2565d.webp","art/guide-5-0.webp":"./assets/art-guide-5-0-a75b72e7ad06.webp","art/guide-5-1.webp":"./assets/art-guide-5-1-26b854aeaaa4.webp","art/guide-5-2.webp":"./assets/art-guide-5-2-c4ff04dc4592.webp","art/guide-5-3.webp":"./assets/art-guide-5-3-089f34ecb250.webp","art/guide-5-4.webp":"./assets/art-guide-5-4-3e232ab82429.webp","art/guide-5-5.webp":"./assets/art-guide-5-5-b88449305295.webp","art/guide-5-6.webp":"./assets/art-guide-5-6-8deb84dacca3.webp","art/guide-5-7.webp":"./assets/art-guide-5-7-adb6acaf596c.webp","art/guide-6-0.webp":"./assets/art-guide-6-0-cee15d6c40f6.webp","art/guide-6-1.webp":"./assets/art-guide-6-1-6a1909434bcc.webp","art/guide-6-2.webp":"./assets/art-guide-6-2-e4dd35e444e0.webp","art/guide-6-3.webp":"./assets/art-guide-6-3-3d5ffeb5db12.webp","art/guide-6-4.webp":"./assets/art-guide-6-4-b935e007c7a6.webp","art/guide-6-5.webp":"./assets/art-guide-6-5-b14ad2c49d69.webp","art/guide-6-6.webp":"./assets/art-guide-6-6-e770b8297b87.webp","art/guide-6-7.webp":"./assets/art-guide-6-7-0f417a4dd303.webp","art/guide-7-0.webp":"./assets/art-guide-7-0-45c843636394.webp","art/guide-7-1.webp":"./assets/art-guide-7-1-d30f5adb686d.webp","art/guide-7-2.webp":"./assets/art-guide-7-2-072616ff7ce8.webp","art/guide-7-3.webp":"./assets/art-guide-7-3-06063966869e.webp","art/guide-7-4.webp":"./assets/art-guide-7-4-f12dd923ee85.webp","art/guide-7-5.webp":"./assets/art-guide-7-5-38e323c68c33.webp","art/guide-7-6.webp":"./assets/art-guide-7-6-874853416c2f.webp","art/guide-7-7.webp":"./assets/art-guide-7-7-eaba488aea71.webp","art/guide-7-sea.webp":"./assets/art-guide-7-sea-e3e92ff6a74a.webp","art/guide-9-0.webp":"./assets/art-guide-9-0-27734fe55c4e.webp","art/guide-9-1.webp":"./assets/art-guide-9-1-a23d5bd33c5a.webp","art/guide-9-2.webp":"./assets/art-guide-9-2-033693958bee.webp","art/guide-9-3.webp":"./assets/art-guide-9-3-036da130a43b.webp","art/guide-9-4.webp":"./assets/art-guide-9-4-0274810e5f9a.webp","art/guide-9-5.webp":"./assets/art-guide-9-5-3967450bd52b.webp","art/guide-9-6.webp":"./assets/art-guide-9-6-809fde17883d.webp","art/guide-9-7.webp":"./assets/art-guide-9-7-a94ebc09a3fe.webp","art/kart-0.webp":"./assets/art-kart-0-d59ea313c3ca.webp","art/kart-1.webp":"./assets/art-kart-1-67b1a889cb56.webp","art/kart-10.webp":"./assets/art-kart-10-d2fc162553a6.webp","art/kart-11.webp":"./assets/art-kart-11-94bff1dec4cf.webp","art/kart-2.webp":"./assets/art-kart-2-3b0003029f84.webp","art/kart-3.webp":"./assets/art-kart-3-4b8dd18f909a.webp","art/kart-4.webp":"./assets/art-kart-4-27b6d3955f7d.webp","art/kart-5.webp":"./assets/art-kart-5-4a8a7c6b78bc.webp","art/kart-6.webp":"./assets/art-kart-6-3b8bb46b39da.webp","art/kart-7.webp":"./assets/art-kart-7-db3c21ccd8f4.webp","art/kart-8.webp":"./assets/art-kart-8-62bce150ee68.webp","art/kart-9.webp":"./assets/art-kart-9-3cd63719552e.webp","art/port-0.webp":"./assets/art-port-0-4e2551cbe2ed.webp","art/port-1.webp":"./assets/art-port-1-f831d0ee2d98.webp","art/port-2.webp":"./assets/art-port-2-a1a86f53e337.webp","art/port-3.webp":"./assets/art-port-3-e613c3daec35.webp","art/port-4.webp":"./assets/art-port-4-1d42cce1d147.webp","art/port-5.webp":"./assets/art-port-5-5994b77d1b77.webp","art/port-6.webp":"./assets/art-port-6-43290aca8c5b.webp","art/port-7.webp":"./assets/art-port-7-062a3bfe3ed4.webp","art/sunburst.webp":"./assets/art-sunburst-ec8d52bb74c7.webp"}</script>
-  <script type="module" crossorigin src="./assets/index-Dw_STsQl.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DlwUhyBN.css">
-  <link rel="license" href="./LICENSE.md">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071f49">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Agent Kart</title>
+<script>
+window.kartTransit=location.hash
+if(location.hash)history.replaceState(null,'',location.pathname+location.search)
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 56% 34%,#164e85,#081e48 73%);min-height:100vh;min-height:100dvh;display:grid;place-items:center;font:700 16px/1.6 system-ui,sans-serif;color:#fff}
+main{text-align:center;padding:20px;width:min(94%,32em)}
+h1{margin:0;font:1000 italic clamp(36px,9vw,70px)/.85 Arial,sans-serif;letter-spacing:-.06em;color:#ffcc26;transform:rotate(-5deg) skew(-5deg);text-shadow:0 .055em #ec6009,.06em .1em #061533}
+h1 b{color:white}i{display:block;margin:28px auto 0;height:6px;width:min(70%,220px);background:#001636;overflow:hidden;border-radius:20px}
+i:after{content:'';display:block;width:55%;height:100%;background:#25edcd;border-radius:20px;animation:go .9s ease-in-out infinite alternate}
+@keyframes go{to{transform:translateX(85%)}}
+@media(prefers-reduced-motion:reduce){i:after{width:100%;animation:none}}
+p{font-size:clamp(14px,2vw,17px);margin:20px 0 0}nav{display:none}.rescue nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.65em;margin-top:1em}.rescue i{display:none}
+a{color:#081f49;background:#f7f6ec;text-decoration:none;border-radius:1.5em;padding:.6em 1.25em}a:last-child{background:#ffd32e}
+</style>
 </head>
 <body>
-<canvas id="game" aria-label="포르토 솔레 서킷"></canvas>
-<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<defs>
-<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor"/><path d="M16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
-<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
-<symbol id="how" viewBox="0 0 24 24"><path d="M7 5.5h10q3 0 4 5l1.2 6c.45 2.6-2.5 3.5-4.1 1.6L15 15H9l-3.1 3.1c-1.6 1.9-4.55 1-4.1-1.6l1.2-6q1-5 4-5zM6 10.4h4m-2-2v4m7-1h.1m2.4-2.3h.1"/></symbol>
-<symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></symbol>
-<symbol id="pauseIcon" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="5"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="m8 5 7 7-7 7" stroke-width="4"/></symbol>
-<symbol id="arrows" viewBox="0 0 32 24" fill="currentColor" stroke="none"><path d="M0 2h9l7 10-7 10H0l7-10zm13 0h9l7 10-7 10h-9l7-10z"/></symbol>
-<symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M3 10h18M9 18l-2-8m8 8 2-8m-7 3h4"/></symbol>
-<symbol id="turn" viewBox="0 0 24 24"><path d="M6 16c-7-2-4-8 6-8s13 6 6 8M7 13l1 4-4 .6M17 13l-1 4 4 .6M12 4v16"/></symbol>
-<symbol id="chart" viewBox="0 0 24 24"><path d="m2 5 7-2 6 2 7-2v16l-7 2-6-2-7 2zM9 3v16M15 5v16"/></symbol>
-<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 13.8 4 9a8 8 0 1 1 16 0c0 4.8-8 13-8 13Z" fill="currentColor"/><circle cx="12" cy="9" r="3" stroke="none" fill="#18335e"/></symbol>
-<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke-width="3"/></symbol>
-<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
-<symbol id="rocket" viewBox="0 0 24 24"><path d="m5 14 7-7q4-4 9-4 0 5-4 9l-7 7zm1-2H2l5-5h5m0 11v4l5-5v-5M2 22l4-4"/><circle cx="15" cy="9" r="1"/></symbol>
-<symbol id="pulse" viewBox="0 0 24 24"><path d="M4 8h9a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M5 16h9a3 3 0 1 1-3 3"/></symbol>
-<symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 9 4-1 8q-2 5-8 8-6-3-8-8L3 6ZM8 12l3 3 5-6"/></symbol>
-
-<symbol id="camera" viewBox="0 0 24 24"><path d="M9 4h6l1.5 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3.5Z"/><circle cx="12" cy="13" r="4"/><path d="M18 10h.4"/></symbol>
-<symbol id="savePhoto" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
-<symbol id="movie" viewBox="0 0 24 24"><path d="M3 8h12v12H3zM15 12l6-3v10l-6-3z"/><circle cx="6" cy="5" r="3"/><circle cx="12" cy="5" r="3"/></symbol>
-<symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></symbol>
-<symbol id="gear" viewBox="0 0 24 24"><path d="M9 4l.8-2h4.4l.8 2 2 .9 2.4-.5 2.2 3.8-1.7 1.9v3.8l1.7 1.9-2.2 3.8-2.4-.5-2 .9-.8 2H9.8L9 20l-2-.9-2.4.5-2.2-3.8 1.7-1.9v-3.8L2.4 8.2l2.2-3.8 2.4.5z"/><circle cx="12" cy="12" r="3.6"/></symbol>
-<symbol id="speedo" viewBox="0 0 24 24"><path d="M3 18A10 10 0 1 1 21 18M6 12h1m5-5v1m5 4h1m-6 4 5-7"/><circle cx="12" cy="16" r="1.6"/></symbol>
-<symbol id="dial" viewBox="0 0 24 24"><path d="M10 2h4m-2 0v3m8 0-2 2M12 9v5l3 1"/><circle cx="12" cy="13" r="8.6"/></symbol>
-<symbol id="cup" viewBox="0 0 24 24"><path d="M6 3h12v5q0 8-6 8T6 8ZM5 5H2v2q0 4 5 5m12-7h3v2q0 4-5 5M12 16v4m-5 1h10"/></symbol>
-<symbol id="stamp" viewBox="0 0 24 24"><path d="M3 16q0-4 6-4v-2q-5-8 3-8t3 8v2q6 0 6 4v2H3zm1 6h16"/></symbol>
-<symbol id="plane" viewBox="0 0 24 24"><path d="m2 10 20-8-6 20-5-9-9-3zm9 3L21 3M11 13l-3 7 5-4"/></symbol>
-<symbol id="bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M14 1 3 14h8l-1 9 11-13h-8z"/></symbol>
-<symbol id="helmet" viewBox="0 0 24 24"><path d="M13 20H4A12 12 0 0 1 3 14C3 7 6.5 3 13 3c6 0 9 5 9 12l-1 4z"/><path d="M21 10H11l4 5h7"/></symbol>
-<symbol id="car" viewBox="0 0 24 24"><path d="M3 18h18v-5l-2-2-2-6H7l-2 6-2 2zm2-7h14m-13 4h1m10 0h1M5 18v2m14-2v2M2 9l3 2m14 0 3-2"/></symbol>
-<symbol id="yes" viewBox="0 0 24 24"><path d="m4 12 5.3 5.3L20 6.7" stroke-width="4"/></symbol>
-<symbol id="flag" viewBox="0 0 24 24"><path d="M4 22V3m0 1c6-6 10 5 17-1v11c-7 6-11-5-17 1"/></symbol>
-<symbol id="crest" viewBox="0 0 160 92">
-<g stroke="#092141" stroke-linejoin="round" stroke-width="4">
-<circle cx="80" cy="45" r="40" fill="#ffa219"/>
-<path d="M80 9v12m0 48v12M44 45h12m48 0h12M55 20l8 8m34 34 8 8m0-50-8 8M63 62l-8 8" stroke="#ffdc30" stroke-width="7"/>
-<circle cx="80" cy="45" r="24" fill="#ffdd39" stroke="#fff6a1"/>
-<path d="M54 35 3 22l6 12q3 8 16 10l-13-2 5 9q3 5 16 6l-10 1q3 8 31 8M106 35l51-13-6 12q-3 8-16 10l13-2-5 9q-3 5-16 6l10 1q-3 8-31 8" fill="#fff6da"/>
-<rect x="45" y="29" width="70" height="45" rx="7" fill="#fffde1"/>
-<path d="m49 69 31-23 31 23" stroke="#ffab30" stroke-width="3"/>
-<path d="m49 34 31 23 31-23" stroke="#ff5525" stroke-width="5"/>
-<circle cx="80" cy="55" r="8" fill="#ffbd14" stroke="#e53618"/>
-</g></symbol>
-<linearGradient id="logoGold" x2="0" y2="1"><stop stop-color="#fff184"/><stop offset=".51" stop-color="#ffd426"/><stop offset=".52" stop-color="#ffc322"/><stop offset=".97" stop-color="#ff930e"/></linearGradient>
-<linearGradient id="logoCream" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".54" stop-color="#fffbe0"/><stop offset="1" stop-color="#ffd896"/></linearGradient>
-<pattern id="flagInk" width="21" height="21" patternUnits="userSpaceOnUse"><path fill="#fffce8" d="M0 0h21v21H0z"/><path fill="#1b3461" d="M0 0h10.5v10.5H0zm10.5 10.5H21V21H10.5z"/></pattern>
-<symbol id="agent" viewBox="0 0 176 91">
-  <g stroke="#0b1e43" stroke-linejoin="round" stroke-width="4">
-    <path d="M59 33 4 18l9 13 22 7-22-4 11 14 19 4-18-1 12 12 27 5m53-35 55-15-9 13-22 7 22-4-11 14-19 4 18-1-12 12-27 5" fill="#fff8dc"/>
-    <path d="M44 53C38 19 76 5 85 5c36-1 55 18 47 52L99 73l-27-1Z" fill="#ffb317"/>
-    <path d="M52 32q4-15 24-19L67 28Z" stroke="none" fill="#fff6b6"/>
-    <path d="M83 8q13 3 17 21l6 23" fill="none" stroke="#ff6826" stroke-width="8"/>
-    <rect x="36" y="35" width="23" height="30" rx="10" fill="#148cf1"/>
-    <rect x="117" y="35" width="23" height="30" rx="10" fill="#148cf1"/>
-    <rect x="47" y="29" width="82" height="48" rx="18" fill="#fff9e4"/>
-    <rect x="55" y="36" width="66" height="33" rx="13" fill="#0d304e"/>
-    <path d="M74 47v11m28-11v11" stroke="#62fff1" stroke-width="8" stroke-linecap="round"/>
-    <path d="M63 42h46" stroke="#ffffff" stroke-opacity=".22" stroke-width="3"/>
-    <path d="M128 6l4 9 8 2-8 3-4 9-4-9-8-3 8-2Z" stroke="none" fill="#fff"/>
-  </g>
-</symbol>
-<g id="typemark" font-family="Montserrat Variable,sans-serif" font-weight="900" letter-spacing="-3.8">
-<text x="26" y="144" textLength="438" lengthAdjust="spacingAndGlyphs" font-size="98">AGENT</text>
-<text x="126" y="218" textLength="308" lengthAdjust="spacingAndGlyphs" font-size="104">KART</text>
-</g>
-<symbol id="brand" viewBox="0 0 510 248">
-<g transform="rotate(-6 254 130) translate(39 0) skewX(-12)" stroke-linejoin="round">
-<path fill="#132c52" stroke="#fff4ce" stroke-width="11" d="M69 67H448L405 218H86L55 155Z"/>
-<path fill="#ff5128" stroke="#091e43" stroke-width="8" d="M28 119 461 94l-19 75H425L390 225H134L74 206l6-13H58L38 168h23z"/>
-<path d="M3 94h67l-6 12H16zm3 25h53l-6 9H14zm3 22h41l-6 6H17z" fill="#ffcb31" transform="translate(-10 3)"/>
-<path d="M44 154h116l-19 56H80Z" fill="url(#flagInk)" stroke="#071e43" stroke-width="9"/>
-<path d="M412 157h46l-4 9h-42zm-3 16h37l-5 9h-32zm-5 17h24l-4 8h-20z" fill="#ffd234"/>
-<use href="#agent" x="150" y="-2" width="186" height="98"/>
-<use href="#typemark" stroke="#fff4d2" stroke-width="22" transform="translate(-3 3)"/>
-<use href="#typemark" stroke="#091d41" stroke-width="16" transform="translate(-3 6)"/>
-<use href="#typemark" stroke="#091d41" stroke-width="13.3"/>
-<use href="#typemark" fill="#ed4417" transform="translate(0 4)"/>
-<text font-family="Montserrat Variable,sans-serif" font-weight="900" letter-spacing="-3.8" x="26" y="144" textLength="438" lengthAdjust="spacingAndGlyphs" font-size="98" fill="url(#logoGold)">AGENT</text>
-<text font-family="Montserrat Variable,sans-serif" font-weight="900" letter-spacing="-3.8" x="126" y="218" textLength="308" lengthAdjust="spacingAndGlyphs" font-size="104" fill="url(#logoCream)">KART</text>
-<path d="M424 58l4-15 4 15 11 4-11 4-4 14-4-14-11-4Z" fill="#fff"/>
-</g>
-</symbol>
-</defs></svg>
-<dialog id="turnPhone" aria-labelledby="turnMessage">
-  <svg class="logo" aria-label="에이전트 카트"><use href="#brand"/></svg>
-  <div class="turnMotion" aria-hidden="true">
-    <svg viewBox="0 0 220 220">
-      <g class="phoneShell">
-        <rect x="69" y="32" width="82" height="156" rx="16" fill="#0d2552" stroke="#fffae8" stroke-width="7"/>
-        <rect x="77" y="41" width="66" height="138" rx="9" fill="#1485d1"/>
-        <path d="M101 47h18" stroke="#112c51" stroke-width="6" stroke-linecap="round"/>
-        <path d="M100 171h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
-      </g>
-      <path d="M150 13Q196 28 204 76m-18-12 18 15 10-21M70 207Q24 192 16 144m18 12-18-15-10 21" fill="none" stroke="#ffce22" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-      <g class="flagReady" fill="#fff9e6" stroke="none"><path d="M89 92h8v37h-8zM97 92h14v12H97zm14 12h14v12h-14zm14-12h10v12h-10z"/><path fill="#ffd632" d="M97 104h14v12H97zm14-12h14v12h-14zm14 12h10v12h-10z"/></g>
-    </svg>
-  </div>
-  <strong id="turnMessage">가로로 돌려 주세요</strong>
-</dialog>
-<div id="boot">
-  <div class="splashBurst"></div>
-  <svg aria-label="에이전트 카트" class="logo"><use href="#brand"/></svg>
-  <div id="loadbar"><div></div></div>
-  <span id="loadtext">차고를 여는 중</span><small class="release">v0.9.1</small>
-</div>
-<main id="garage" hidden>
-  <div class="paper"><div class="rays"></div></div>
-  <section id="choices" aria-label="차고">
-    <svg aria-label="에이전트 카트" class="logo"><use href="#brand"/></svg>
-    <section class="picker">
-      <header><span><svg><use href="#helmet"/></svg>드라이버</span><strong id="driverName"></strong><small id="driverIndex"></small></header>
-      <div class="slots" id="faces"></div>
-    </section>
-    <section class="picker">
-      <header><span><svg><use href="#car"/></svg>카트</span><strong id="kartName"></strong><small id="kartKind"></small></header>
-      <div class="slots" id="rides"></div>
-    </section>
-    <div id="stats">
-      <div><svg><use href="#speedo"/></svg>최고 속도<i></i></div>
-      <div><svg><use href="#bolt"/></svg>가속력<i></i></div>
-      <div><svg><use href="#wheel"/></svg>핸들링<i></i></div>
-    </div>
-    <div id="switcher" aria-label="레이스 종류">
-      <button id="journey" title="모드와 코스 선택 (X)" aria-haspopup="dialog"><svg><use href="#cup"/></svg><b>모드 · 코스</b><svg><use href="#arrow"/></svg></button>
-      <button id="gp"><svg><use href="#flag"/></svg>자유 경기</button>
-      <button id="tt"><svg><use href="#dial"/></svg>타임어택</button>
-    </div>
-  </section>
-  <button id="location" aria-label="포르토 솔레 코스 공략" aria-haspopup="dialog" title="코스 공략 (G)">
-    <img alt="" id="locationArt"><strong><b>포르토 솔레</b><span>자유 경기　·　1,273 m</span></strong>
-    <svg class="fold"><use href="#chart"/></svg>
-  </button>
-  <button id="finale" aria-label="피날레 특이점 코스 선택" aria-haspopup="dialog">
-    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <path fill="#ffe878" d="M20 2q1 16 16 17-15 1-16 18Q19 20 4 19 19 18 20 2Z"/>
-      <ellipse cx="20" cy="20" rx="20" ry="6.5" stroke="#b3fcff" stroke-width="2" transform="rotate(-32 20 20)"/>
-      <circle cx="30" cy="6" r="2.3" fill="#fff"/>
-    </svg>
-    <b>특이점</b><svg><use href="#arrow"/></svg>
-  </button>
-  <div class="tools">
-    <button id="postbox" title="엽서 앨범 (B)" aria-label="엽서 앨범" aria-haspopup="dialog"><svg><use href="#mail"/></svg><span id="postmark">0</span></button>
-    <button id="help" aria-label="조작법" title="조작법 (H)"><svg><use href="#how"/></svg></button>
-    <button id="settings" aria-label="설정" title="설정 (O)"><svg><use href="#gear"/></svg></button>
-    <button id="audio" aria-label="소리" title="소리 (M)"><svg><use href="#speaker"/></svg></button>
-    <button id="screen" aria-label="전체 화면" title="전체 화면 (F)"><svg><use href="#full"/></svg></button>
-  </div>
-  <div class="orbit">
-    <button id="prev" aria-label="이전 카트"><svg><use href="#arrow"/></svg></button>
-    <button id="next" aria-label="다음 카트"><svg><use href="#arrow"/></svg></button>
-  </div>
-  <div id="bottom">
-    <div class="garageActions">
-      <button id="resume" hidden><svg><use href="#cup"/></svg><span></span></button>
-      <button id="difficulty" title="상대 난이도 (Q)"><i></i><b>보통</b><svg><use href="#arrow"/></svg></button>
-      <span id="personal" hidden></span>
-      <div class="rotate"><svg><use href="#turn"/></svg>드래그로 회전</div>
-    </div>
-    <button id="start"><span class="shine"></span><svg><use href="#arrows"/></svg><b>레이스 시작</b><kbd>ENTER</kbd></button>
-  </div>
+<main>
+<h1>AGENT <b>KART</b></h1>
+<i></i>
+<p id="notice" role="status"></p>
+<nav><a id="backup"></a><a id="proceed" href="https://agent-kart.pages.dev/">Agent Kart</a></nav>
+<noscript><a href="https://agent-kart.pages.dev/">Agent Kart</a></noscript>
 </main>
-<button id="curtainSkip" aria-label="건너뛰고 경기 결과 보기" hidden><svg><use href="#arrows"/></svg></button>
-<div id="hud" hidden>
-  <button id="pause" aria-label="일시정지"><svg><use href="#pauseIcon"/></svg></button>
-  <div id="power"></div>
-  <div id="records"><span id="lap">LAP　1 / 3</span><time id="time">0:00.00</time><div id="ghostTime" hidden></div></div>
-  <div id="placing"><b id="rank">5</b><span id="suffix">TH</span><div id="rival"></div><div id="receipt" hidden></div></div>
-  <canvas id="map" width="480" height="512" aria-label="미니맵"></canvas>
-  <div id="speed">
-    <svg viewBox="0 0 212 84"><path d="M9 68Q36 9 92 9h111"/><path id="mph" d="M9 68Q36 9 92 9h111" pathLength="100"/></svg>
-    <div><b>0</b><small>km/h</small></div>
-  </div>
-  <div id="charge" hidden><div><i></i><i></i><i></i></div><span>DRIFT</span></div>
-  <div id="notice"></div>
-  <div id="warning" hidden><svg><use href="#plane"/></svg><b id="proximity"></b></div>
-  <div id="count"></div>
-  <div class="controlHint" id="raceHelp"></div>
-  <div id="mailTarget" class="mailTarget" hidden></div>
-  <div id="deliveryBoard" hidden><b></b><span></span><b></b></div>
-  <div id="duo" hidden>
-    <div class="dual"><b></b><span></span><i></i><em></em><strong class="mailTarget"></strong><small><i></i><i></i><i></i></small><div class="controlHint"></div></div>
-    <div class="dual"><b></b><span></span><i></i><em></em><strong class="mailTarget"></strong><small><i></i><i></i><i></i></small><div class="controlHint"></div></div>
-  </div>
-  <div id="radar" hidden><div><i></i><b></b></div><span></span></div>
-  <div class="touch">
-    <button data-key="ArrowLeft" aria-label="왼쪽"><svg><use href="#arrow"/></svg></button>
-    <button data-key="ArrowRight" aria-label="오른쪽"><svg><use href="#arrow"/></svg></button>
-    <button data-key="ArrowUp" aria-label="높이 올리기">상승</button><button data-key="ArrowDown">감속</button><button data-key="KeyX">아이템</button>
-    <button data-key="Space">드리프트</button><button data-key="KeyC" aria-label="후방 보기"><svg><use href="#turn"/></svg></button>
-  </div>
-</div>
-<div id="effects"></div>
-<section id="replay" hidden aria-label="다시 보기">
-  <div class="filmBadge"><b>REPLAY</b><span id="feature"></span></div>
-  <div class="filmActions">
-    <button id="photo" title="포토 모드 (V)" aria-pressed="false"><svg><use href="#camera"/></svg><span>포토</span></button>
-    <button id="exitReplay"><svg><use href="#close"/></svg>결과로</button>
-  </div>
-  <b id="photoGuide" role="status">드래그로 회전 · 확대 조절</b>
-  <div class="viewfinder" hidden id="viewfinder">
-    <div class="lensTools">
-      <button id="recenter" title="구도 초기화 (R)" aria-label="구도 초기화"><svg><use href="#turn"/></svg></button>
-      <label for="focal">확대</label>
-      <input id="focal" type="range" min="65" max="240" step="1" value="100">
-      <output for="focal" id="magnification">1.00×</output>
-      <button id="savePNG" title="사진 저장 (S)"><svg><use href="#savePhoto"/></svg>사진 저장</button>
-    </div>
-  </div>
-  <div id="clips" hidden></div>
-  <div class="controls">
-    <button id="playback" aria-label="일시정지"><svg><use href="#pauseIcon"/></svg></button>
-    <time id="elapsed">0:00.00</time>
-    <input type="range" aria-label="영상 위치" id="seek" min="0" max="1" value="0" step="0.00833333333">
-    <time id="total">0:00.00</time>
-    <button id="rate" title="재생 속도 (X)">1×</button>
-    <button id="angle" title="카메라 변경 (C)"><svg><use href="#turn"/></svg><span>중계</span></button>
-  </div>
-</section>
-<div id="intro" hidden>
-  <div id="tourFormat"></div>
-  <div id="tourSeal" aria-hidden="true"></div>
-  <div id="tourName" class="introPlace"></div>
-  <div id="tourCuts" aria-hidden="true"><i></i><i></i><i></i></div>
-  <button id="skip">건너뛰기 <svg><use href="#arrows"/></svg></button>
-</div>
-<div id="travel" hidden role="status"><div><img alt=""><b></b><em>경기 준비 중</em><i aria-hidden="true"></i></div></div>
-<div id="wipe" aria-hidden="true"><svg><use href="#crest"/></svg></div>
-<div id="sheet" hidden><section id="card" role="dialog" aria-modal="true"></section></div>
-</body></html>
+<script>(function(){var e=`https://agent-kart.pages.dev/`,t={gh:`https://yunam20.github.io/sunkiss-rally/`,cf:`https://agent-kart.yunam20.workers.dev/`},n=[`language`,`options2`,`sound`,`route.1`,`route.2`,`choice.2`,`choice`,`format`,`touch.1`,`touch.quality`],r=e=>n.includes(e)||/^(?:summer\.[12]|memory\.1\.\d{1,2}|timeattack\.3\.\d{1,2}|best\.3\.(?:easy|normal|expert)|gp\.4\.(?:trial\.\d{1,2}\.\d{1,2}|race\.\d{1,2}\.\d{1,2}\.[123]\.(?:0\.85|1|1\.15)\.[01]\.(?:easy|normal|expert)\.[12]))$/.test(e),i=e=>new TextEncoder().encode(e);function a(e){let t=``;for(let n=0;n<e.length;n+=16384)t+=String.fromCharCode(...e.subarray(n,n+16384));return btoa(t).replaceAll(`+`,`-`).replaceAll(`/`,`_`).replace(/=+$/,``)}function o(e){let t=atob(e.replaceAll(`-`,`+`).replaceAll(`_`,`/`)),n=new Uint8Array(t.length);for(let e=0;e<t.length;e++)n[e]=t.charCodeAt(e);return n}var s=async e=>a(new Uint8Array(await crypto.subtle.digest(`SHA-256`,i(e)))),c=e=>crypto.subtle.importKey(`raw`,o(e),`AES-GCM`,!1,[`encrypt`,`decrypt`]),l=(e,t,n,r)=>i([e,t,n,+r].join(`.`));function u(t){let n=new URL(e);if(t.length<=4096&&(t.startsWith(`?`)||t.startsWith(`#`))){let e=t.indexOf(`#`);n.search=e<0?t:t.slice(0,e),n.hash=e<0?``:t.slice(e)}return n.href}function d(e){let n=e?t[e]:void 0,r=document.querySelector(`main`);r.className=`rescue`;let i=document.querySelector(`#backup`);n?i.href=n+`classic.html`:i.hidden=!0;let a=navigator.language.toLowerCase().startsWith(`ko`);document.getElementById(`notice`).textContent=a?`원본 기록은 그대로예요. 저장 공간을 확인하거나 이전 게임에서 기록을 내보내세요.`:`Your original save is safe. Check storage or export your save from the previous game.`,i.textContent=a?`이전 게임 열기`:`Open previous game`,document.getElementById(`proceed`).textContent=a?`새 게임으로`:`Continue to game`}function f(e){let t=[];for(let n=0;n<e.length;n++){let i=e.key(n);if(!i?.startsWith(`sunkiss.`)||!r(i.slice(8)))continue;let a=e.getItem(i);a&&t.push([i.slice(8),a])}return t.sort((e,t)=>e[0]<t[0]?-1:+(e[0]>t[0])),t.length?JSON.stringify(t):``}var p=Object.keys(t).find(e=>new URL(t[e]).origin===location.origin);p&&window.top===window?async function(t,n){let r=/^get=([\w-]{43})\.(\d{1,2})\.([\w-]{43})$/.exec(n),o=location.search+(n?`#`+n:``),d=f(localStorage);if(!d&&!r){location.replace(u(o));return}let p=await s(d);if(!r){let n=a(i(o.length<=4096?o:``));location.replace(e+`transfer#begin=`+t+`.`+p+`.`+n);return}let[,m,h,g]=r,_=Number(h);if(p!==g||!d||_>=32||d.length>1264e4)throw Error(`Changed save`);let v=Math.ceil(d.length/395e3),y=Math.ceil(d.length/v);if(_>=v)throw Error(`Bad part`);let b=_===v-1,x=d.slice(_*y,(_+1)*y),S=crypto.getRandomValues(new Uint8Array(12)),C=await crypto.subtle.encrypt({name:`AES-GCM`,iv:S,additionalData:l(t,p,_,b)},await c(m),i(x)),w=new Uint8Array(S.byteLength+C.byteLength);w.set(S),w.set(new Uint8Array(C),S.byteLength),location.replace(e+`transfer#part=`+_+`.`+Number(b)+`.`+a(w))}(p,function(){let e=window.kartTransit;return delete window.kartTransit,e?.slice(1)??``}()).catch(()=>d(p)):location.replace(e)})();</script>
+</body>
+</html>
